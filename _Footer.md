@@ -1,0 +1,1 @@
+<center><strong> MOTD wiki <3</strong></center>
