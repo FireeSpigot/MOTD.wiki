@@ -1,1 +1,1 @@
-<center><strong> MOTD wiki <3</strong></center>
+<center><strong> MOTD wiki</strong></center>
