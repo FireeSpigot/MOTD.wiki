@@ -1,6 +1,6 @@
-`MessageAPI.sendMessage(player, message);`
+`MessageAPI.sendMessage(player, message);`<br>
 Usage:
-`MessageAPI.sendMessage(p, "&cYou can use color code!");`
-`ActionBarAPI.sendActionbar(p, msg);`
+`MessageAPI.sendMessage(p, "&cYou can use color code!");`<br>
+`ActionBarAPI.sendActionbar(p, msg);`<br>
 Usage:
 `ActionBarAPI.sendActionbar(p, "&cYou can use color code!");`
