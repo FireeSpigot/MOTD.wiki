@@ -1,3 +1,4 @@
+# API Usage:<br><br>
 `MessageAPI.sendMessage(player, message);`<br>
 Usage:<br>
 `MessageAPI.sendMessage(p, "&cYou can use color code!");`<br><br>
