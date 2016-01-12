@@ -7,4 +7,4 @@ Usage:<br>
 `ActionBarAPI.sendActionbar(p, "&cYou can use color code!");`<hr>
 `BroadcastAPI.broadcastMsg(msg);`<br>
 Usage:<br>
-`BroadcastAPI.broadcastMsg("&cYou can use color code!");`
+`BroadcastAPI.broadcastMsg("&cYou can use color code!");`<hr>
