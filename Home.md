@@ -1,1 +1,1 @@
-    test
+`MessageAPI.sendMessage(player, message);`
